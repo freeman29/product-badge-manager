@@ -1,0 +1,19 @@
+{% comment %}
+  Demo section for showing the current product badge metafield on a product template.
+{% endcomment %}
+
+<section class="product-badge-demo">
+  {% render 'product-badge', product: product %}
+</section>
+
+{% schema %}
+{
+  "name": "Product badge demo",
+  "settings": [],
+  "presets": [
+    {
+      "name": "Product badge demo"
+    }
+  ]
+}
+{% endschema %}
