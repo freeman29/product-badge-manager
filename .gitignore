@@ -1,2 +1,7 @@
 .worktrees/
 node_modules
+.env.backend
+.env.frontend
+/docs
+/backend/dist
+/frontend/dist
