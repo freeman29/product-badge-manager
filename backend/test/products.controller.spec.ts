@@ -1,3 +1,4 @@
+import { ProductsService } from '../src/products/products.service';
 import { ProductsController } from '../src/products/products.controller';
 import type { ProductListItem } from '../src/products/products.types';
 
@@ -12,10 +13,12 @@ describe('ProductsController', () => {
       badgeLabel: 'Featured',
     };
 
-    const controller = new ProductsController({
-      getProducts: jest.fn().mockResolvedValue([product]),
-      setBadgeLabel: jest.fn(),
-    });
+    const controller = new ProductsController(
+      {
+        getProducts: jest.fn().mockResolvedValue([product]),
+        setBadgeLabel: jest.fn(),
+      } as unknown as ProductsService,
+    );
 
     await expect(controller.getProducts('10')).resolves.toEqual([product]);
   });

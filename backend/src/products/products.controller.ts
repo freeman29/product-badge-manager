@@ -6,15 +6,15 @@ import {
   Put,
   Query,
 } from '@nestjs/common';
+import { ProductsService } from './products.service';
 import type {
   BadgeUpdateBody,
   ProductListItem,
-  ProductsServiceLike,
 } from './products.types';
 
 @Controller('/api/products')
 export class ProductsController {
-  constructor(private readonly productsService: ProductsServiceLike) {}
+  constructor(private readonly productsService: ProductsService) {}
 
   @Get()
   async getProducts(@Query('first') first = '10'): Promise<ProductListItem[]> {

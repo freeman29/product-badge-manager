@@ -52,9 +52,13 @@ Backend requires:
 - `SHOPIFY_API_VERSION`
 - `PORT`
 
+Example: [`.env.backend.example`](.env.backend.example)
+
 Frontend supports:
 
 - `VITE_API_BASE_URL` for pointing the UI at the backend during development
+
+Example: [`.env.frontend.example`](.env.frontend.example)
 
 ## Setup
 
@@ -63,6 +67,8 @@ pnpm install
 pnpm --dir backend dev
 pnpm --dir frontend dev
 ```
+
+Create local env files from the examples before starting the apps.
 
 Open the frontend app, edit a badge label, and confirm the value appears through the Liquid demo files in your Shopify theme.
 

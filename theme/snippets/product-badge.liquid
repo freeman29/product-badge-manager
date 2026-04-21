@@ -2,7 +2,7 @@
   Demo badge managed by the React admin UI through Shopify Admin GraphQL.
 {% endcomment %}
 
-{% assign badge_label = product.metafields.custom.badge_label.value | strip %}
+{% assign badge_label = product.metafields.custom.badge_label | strip %}
 {% if badge_label != blank %}
   <span class="product-badge">{{ badge_label }}</span>
 {% endif %}
